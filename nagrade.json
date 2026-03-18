@@ -1,0 +1,7 @@
+[
+  {"naziv": "Laptop",     "slika": "assets/nagrade/nagrada_1.png", "sponzor_naziv": "TechCorp",    "sponzor_logo": "assets/sponzori/bredent.png"},
+  {"naziv": "Slusalice",  "slika": "assets/nagrade/nagrada_2.png", "sponzor_naziv": "AudioMax",    "sponzor_logo": "assets/sponzori/coco.png"},
+  {"naziv": "Tablet",     "slika": "assets/nagrade/nagrada_3.png", "sponzor_naziv": "DigiWorld",   "sponzor_logo": "assets/sponzori/sponzor_3.png"},
+  {"naziv": "Mis",        "slika": "assets/nagrade/nagrada_4.png", "sponzor_naziv": "ClickPro",    "sponzor_logo": "assets/sponzori/sponzor_4.png"},
+  {"naziv": "Neo Spectra",  "slika": "assets/nagrade/neospectra_dentsply.png", "sponzor_naziv": "Dentsply Sirona",  "sponzor_logo": "assets/sponzori/dentsply.png"}
+]
